@@ -4,7 +4,7 @@ Student Name: ANKIT KUMAR
 Roll Number: M26CPS002
 Department: Computer Science and Engineering, Indian Institute of Technology Jodhpur
 Email: m26cPS002@iitj.ac.in
-Repository: https://github.com/ankitsandip18022004/ML_assignment_3?utm_source=chatgpt.com
+Repository: https://github.com/ankitsandip18022004/ML_assignment_3
 Submission Document: report/report.pdf (CVPR 2-Column Format, 8 Pages)
 
 1. Executive Summary of Experimental Results
